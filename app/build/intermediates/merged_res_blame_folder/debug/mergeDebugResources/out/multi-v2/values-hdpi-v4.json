@@ -1,0 +1,20 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.davidtobar.evaluacion3_iot.app-mergeDebugResources-37:/values-hdpi-v4/values-hdpi-v4.xml",
+            "map": [
+                {
+                    "source": "C:\\Users\\esteb\\.gradle\\caches\\9.0-milestone-1\\transforms\\a381a17b9af86d3a1f97966272dca7b2\\transformed\\appcompat-1.7.0\\res\\values-hdpi-v4\\values-hdpi-v4.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endLines": "6",
+                        "endColumns": "13",
+                        "endOffsets": "327"
+                    }
+                }
+            ]
+        }
+    ]
+}
