@@ -4,7 +4,7 @@
             "outputFile": "com.davidtobar.evaluacion3_iot.app-mergeDebugResources-37:/values-w360dp-port-v13/values-w360dp-port-v13.xml",
             "map": [
                 {
-                    "source": "C:\\Users\\esteb\\.gradle\\caches\\9.0-milestone-1\\transforms\\22eed0441aca77f7aeb88918a74e239e\\transformed\\material-1.12.0\\res\\values-w360dp-port-v13\\values-w360dp-port-v13.xml",
+                    "source": "C:\\Users\\tallerespa\\.gradle\\caches\\9.0-milestone-1\\transforms\\22eed0441aca77f7aeb88918a74e239e\\transformed\\material-1.12.0\\res\\values-w360dp-port-v13\\values-w360dp-port-v13.xml",
                     "from": {
                         "startLines": "2,3,4,5,6,7,8,9",
                         "startColumns": "4,4,4,4,4,4,4,4",

@@ -9,7 +9,7 @@
     <color name="teal_700">#018786</color>
     <color name="white">#FFFFFF</color>
     <string name="app_name">Evaluación 3 IoT</string>
-    <string name="default_web_client_id">PON_AQUI_TU_WEB_CLIENT_ID_DE_FIREBASE</string>
+    <string name="default_web_client_id" translatable="false">1081385157294-jajn9lspq0bcnen5f300n8i0uiobl5o0.apps.googleusercontent.com</string>
     <string name="gcm_defaultSenderId" translatable="false">1081385157294</string>
     <string name="google_api_key" translatable="false">AIzaSyDlBo34Xy1TGS2rZwtt7FLVYSofa-f1opI</string>
     <string name="google_app_id" translatable="false">1:1081385157294:android:ed4e3dce72585b7807233f</string>

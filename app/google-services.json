@@ -12,7 +12,12 @@
           "package_name": "com.davidtobar.evaluacion3_iot"
         }
       },
-      "oauth_client": [],
+      "oauth_client": [
+        {
+          "client_id": "1081385157294-jajn9lspq0bcnen5f300n8i0uiobl5o0.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
       "api_key": [
         {
           "current_key": "AIzaSyDlBo34Xy1TGS2rZwtt7FLVYSofa-f1opI"
@@ -20,7 +25,12 @@
       ],
       "services": {
         "appinvite_service": {
-          "other_platform_oauth_client": []
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1081385157294-jajn9lspq0bcnen5f300n8i0uiobl5o0.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
         }
       }
     }
